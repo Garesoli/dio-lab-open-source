@@ -1,0 +1,1 @@
+Atualmente desenvolvo em Python, PHP, VBA, etc. Procuro aprimorar minhas habilidades com programaçao.
